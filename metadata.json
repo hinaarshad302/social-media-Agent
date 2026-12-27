@@ -1,0 +1,6 @@
+{
+  "name": "SociaFlow AI",
+  "description": "One Platform. Every Social. Powered by AI. An enterprise multi-agent social media management workforce with human-in-the-loop approvals.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
